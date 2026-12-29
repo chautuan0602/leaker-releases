@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; manifest-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://biquote.io wss://biquote.io https://data-api.binance.vision wss://data-stream.binance.vision https://qikpwieonkfnnwbqgiua.supabase.co wss://qikpwieonkfnnwbqgiua.supabase.co; base-uri 'none'; form-action 'self'">
+<meta name="robots" content="noindex">
+<title>Leaker · Thị trường</title><link rel="icon" href="leaker-icon.png"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="web.css">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Leaker"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#0d171f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+</head><body>
+<header><img src="leaker-icon.png" width="42" height="42" alt=""><div><strong>LEAKER</strong><small>Web · 3.2.8</small></div>
+<span id="connection" hidden>Đang kết nối</span></header>
+<div id="tools"><span id="identity"></span><input type="file" id="package" accept=".json,application/json" hidden><button id="check">Kiểm tra tệp cập nhật</button><button id="logout" hidden>Đăng xuất</button></div>
+<div id="notice" role="status"></div>
+<main id="gate" hidden><section>
+<div class="tabs"><button id="login" aria-pressed="true">Đăng nhập</button><button id="register" aria-pressed="false">Đăng ký</button></div>
+<form id="credentials">
+<label>Email<input type="email" id="username" autocomplete="username" required minlength="3" maxlength="254" autocapitalize="none" spellcheck="false" placeholder="trader@example.com"></label>
+<label>Mật khẩu<input id="password" type="password" required minlength="12" maxlength="128" autocomplete="current-password" placeholder="Tối thiểu 12 ký tự"></label>
+<label id="repeat" hidden>Nhập lại mật khẩu<input type="password" id="confirm" maxlength="128" autocomplete="new-password"></label>
+<div role="alert" id="error"></div><button id="submit">Đăng nhập</button></form>
+</section><small id="release"></small><small id="licences"><a href="THIRD-PARTY.txt" target="_blank" rel="noopener">Giấy phép mã nguồn</a></small></main>
+<main id="dashboard" hidden>
+<div id="bar"></div>
+<div id="workspace"><aside id="drawing-dock"></aside><div id="center-stage"><div id="strip"><b id="market-name"></b><span id="ohlc"></span><strong id="price"></strong><span id="live"></span><time id="countdown" aria-label="Thời gian còn lại của nến" title="Còn lại đến khi đóng nến"></time><span id="detail"></span></div>
+<small id="tick-hint" hidden>Nến theo tick · Nến đầu và lúc mất kết nối có thể thiếu dữ liệu</small><div id="replay" hidden>Replay · Giá đầu trang vẫn trực tiếp</div>
+<div id="boards"></div></div><aside id="rail"></aside></div>
+<div id="sheet" hidden><div class="top"><b id="title"></b><button id="dismiss" aria-label="Đóng"></button></div><div id="body"></div></div>
+<div id="nav"></div><div id="toast" role="status"></div>
+</main><script src="bundle.js"></script><script src="web.js"></script></body></html>
+
+
